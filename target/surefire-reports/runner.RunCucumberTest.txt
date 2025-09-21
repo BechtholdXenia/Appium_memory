@@ -1,0 +1,56 @@
+-------------------------------------------------------------------------------
+Test set: runner.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 2, Skipped: 4, Time elapsed: 51.99 s <<< FAILURE! -- in runner.RunCucumberTest
+Memory game basics.Find as many pairs as possible within 90 seconds -- Time elapsed: 47.59 s <<< ERROR!
+org.openqa.selenium.WebDriverException: 
+The process has received SIGINT signal
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, findElement {value=de.simplytest.simplyturn:id/tile_1_3, using=id}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at pages.MemoryPage.tile(MemoryPage.java:37)
+	at pages.MemoryPage.tileText(MemoryPage.java:45)
+	at pages.MemoryPage.isTileHidden(MemoryPage.java:92)
+	at pages.MemoryPage.countHiddenTiles(MemoryPage.java:199)
+	at support.MemorySolver.solveAllPairs(MemorySolver.java:35)
+	at steps.MemorySteps.iSolvePairsForAtMostSeconds(MemorySteps.java:124)
+	at ✽.I solve pairs for at most 90 seconds(classpath:features/memory.feature:26)
+
+RunCucumberTest.Cucumber -- Time elapsed: 47.60 s <<< ERROR!
+org.openqa.selenium.NoSuchSessionException: 
+A session is either terminated or not started
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, quit {}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:230)
+	at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:458)
+	at support.DriverFactory.quitDriver(DriverFactory.java:73)
+	at support.Hooks.afterAll(Hooks.java:16)
+

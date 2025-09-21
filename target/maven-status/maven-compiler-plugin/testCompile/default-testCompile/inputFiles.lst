@@ -1,0 +1,6 @@
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/pages/MemoryPage.java
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/support/MemorySolver.java
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/runner/RunCucumberTest.java
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/steps/MemorySteps.java
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/support/Hooks.java
+/Users/xeniabechthold/Workshop/appium_tests/src/test/java/support/DriverFactory.java

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="runner.RunCucumberTest" time="51.994" tests="6" errors="2" skipped="4" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/xeniabechthold/Workshop/appium_tests/target/test-classes:/Users/xeniabechthold/Workshop/appium_tests/target/classes:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-java/7.16.1/cucumber-java-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-core/7.16.1/cucumber-core-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-gherkin/7.16.1/cucumber-gherkin-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.16.1/cucumber-gherkin-messages-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/datatable/7.16.1/datatable-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-plugin/7.16.1/cucumber-plugin-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/docstring/7.16.1/docstring-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/html-formatter/21.3.0/html-formatter-21.3.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/junit-xml-formatter/0.3.0/junit-xml-formatter-0.3.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/xeniabechthold/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.16.1/cucumber-junit-platform-engine-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/appium/java-client/10.0.0/java-client-10.0.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-api/4.35.0/selenium-api-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.35.0/selenium-remote-driver-4.35.0.jar:/Users/xeniabechthold/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/xeniabechthold/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-api/1.53.0/opentelemetry-api-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-context/1.53.0/opentelemetry-context-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-common/1.53.0/opentelemetry-common-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.53.0/opentelemetry-exporter-logging-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.53.0/opentelemetry-sdk-common-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.53.0/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.53.0/opentelemetry-sdk-extension-autoconfigure-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.53.0/opentelemetry-sdk-trace-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.53.0/opentelemetry-sdk-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.53.0/opentelemetry-sdk-metrics-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.53.0/opentelemetry-sdk-logs-1.53.0.jar:/Users/xeniabechthold/.m2/repository/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-http/4.35.0/selenium-http-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-json/4.35.0/selenium-json-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.35.0/selenium-manager-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-os/4.35.0/selenium-os-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-support/4.35.0/selenium-support-4.35.0.jar:/Users/xeniabechthold/.m2/repository/com/google/code/gson/gson/2.13.1/gson-2.13.1.jar:/Users/xeniabechthold/.m2/repository/com/google/errorprone/error_prone_annotations/2.38.0/error_prone_annotations-2.38.0.jar:/Users/xeniabechthold/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/Users/xeniabechthold/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite/1.13.4/junit-platform-suite-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-api/1.13.4/junit-platform-suite-api-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.13.4/junit-platform-suite-engine-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.13.4/junit-platform-suite-commons-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-launcher/1.13.4/junit-platform-launcher-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-engine/1.13.4/junit-platform-engine-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-commons/1.13.4/junit-platform-commons-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.13.4/junit-jupiter-api-5.13.4.jar:/Users/xeniabechthold/.m2/repository/org/slf4j/slf4j-simple/2.0.12/slf4j-simple-2.0.12.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Europe/Berlin"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="DE"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/xeniabechthold/Workshop/appium_tests/target/surefire/surefirebooter-20250921090823670_3.jar /Users/xeniabechthold/Workshop/appium_tests/target/surefire 2025-09-21T09-08-23_633-jvmRun1 surefire-20250921090823670_1tmp surefire_0-20250921090823670_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="runner.RunCucumberTest"/>
+    <property name="surefire.test.class.path" value="/Users/xeniabechthold/Workshop/appium_tests/target/test-classes:/Users/xeniabechthold/Workshop/appium_tests/target/classes:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-java/7.16.1/cucumber-java-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-core/7.16.1/cucumber-core-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-gherkin/7.16.1/cucumber-gherkin-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.16.1/cucumber-gherkin-messages-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/datatable/7.16.1/datatable-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-plugin/7.16.1/cucumber-plugin-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/docstring/7.16.1/docstring-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/html-formatter/21.3.0/html-formatter-21.3.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/junit-xml-formatter/0.3.0/junit-xml-formatter-0.3.0.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/xeniabechthold/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/xeniabechthold/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.16.1/cucumber-junit-platform-engine-7.16.1.jar:/Users/xeniabechthold/.m2/repository/io/appium/java-client/10.0.0/java-client-10.0.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-api/4.35.0/selenium-api-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.35.0/selenium-remote-driver-4.35.0.jar:/Users/xeniabechthold/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/xeniabechthold/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/xeniabechthold/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-api/1.53.0/opentelemetry-api-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-context/1.53.0/opentelemetry-context-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-common/1.53.0/opentelemetry-common-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.53.0/opentelemetry-exporter-logging-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.53.0/opentelemetry-sdk-common-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.53.0/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.53.0/opentelemetry-sdk-extension-autoconfigure-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.53.0/opentelemetry-sdk-trace-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.53.0/opentelemetry-sdk-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.53.0/opentelemetry-sdk-metrics-1.53.0.jar:/Users/xeniabechthold/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.53.0/opentelemetry-sdk-logs-1.53.0.jar:/Users/xeniabechthold/.m2/repository/net/bytebuddy/byte-buddy/1.17.6/byte-buddy-1.17.6.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-http/4.35.0/selenium-http-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-json/4.35.0/selenium-json-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.35.0/selenium-manager-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-os/4.35.0/selenium-os-4.35.0.jar:/Users/xeniabechthold/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/xeniabechthold/.m2/repository/org/seleniumhq/selenium/selenium-support/4.35.0/selenium-support-4.35.0.jar:/Users/xeniabechthold/.m2/repository/com/google/code/gson/gson/2.13.1/gson-2.13.1.jar:/Users/xeniabechthold/.m2/repository/com/google/errorprone/error_prone_annotations/2.38.0/error_prone_annotations-2.38.0.jar:/Users/xeniabechthold/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/Users/xeniabechthold/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite/1.13.4/junit-platform-suite-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-api/1.13.4/junit-platform-suite-api-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.13.4/junit-platform-suite-engine-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.13.4/junit-platform-suite-commons-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-launcher/1.13.4/junit-platform-launcher-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-engine/1.13.4/junit-platform-engine-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/xeniabechthold/.m2/repository/org/junit/platform/junit-platform-commons/1.13.4/junit-platform-commons-1.13.4.jar:/Users/xeniabechthold/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.13.4/junit-jupiter-api-5.13.4.jar:/Users/xeniabechthold/.m2/repository/org/slf4j/slf4j-simple/2.0.12/slf4j-simple-2.0.12.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/xeniabechthold"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-09-16"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/xeniabechthold/Workshop/appium_tests"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/xeniabechthold/Workshop/appium_tests/target/surefire/surefirebooter-20250921090823670_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="cucumber.plugin" value="pretty"/>
+    <property name="java.runtime.version" value="25"/>
+    <property name="user.name" value="xeniabechthold"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/xeniabechthold/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/vv/n1pgzpxj40nfpjqh7trthzx80000gn/T/"/>
+    <property name="java.version" value="25"/>
+    <property name="user.dir" value="/Users/xeniabechthold/Workshop/appium_tests"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/xeniabechthold/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="Reset shows all question marks" classname="Memory game basics" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@single_run&apos; did not match this scenario"/>
+  </testcase>
+  <testcase name="Find any matching pair on the board" classname="Memory game basics" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@single_run&apos; did not match this scenario"/>
+  </testcase>
+  <testcase name="Find as many pairs as possible within 90 seconds" classname="Memory game basics" time="47.587">
+    <error message="The process has received SIGINT signal&#10;Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.6.1&apos;, java.version: &apos;25&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, findElement {value=de.simplytest.simplyturn:id/tile_1_3, using=id}]&#10;Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}&#10;Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7" type="org.openqa.selenium.WebDriverException"><![CDATA[org.openqa.selenium.WebDriverException: 
+The process has received SIGINT signal
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, findElement {value=de.simplytest.simplyturn:id/tile_1_3, using=id}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at pages.MemoryPage.tile(MemoryPage.java:37)
+	at pages.MemoryPage.tileText(MemoryPage.java:45)
+	at pages.MemoryPage.isTileHidden(MemoryPage.java:92)
+	at pages.MemoryPage.countHiddenTiles(MemoryPage.java:199)
+	at support.MemorySolver.solveAllPairs(MemorySolver.java:35)
+	at steps.MemorySteps.iSolvePairsForAtMostSeconds(MemorySteps.java:124)
+	at ✽.I solve pairs for at most 90 seconds(classpath:features/memory.feature:26)
+]]></error>
+    <system-out><![CDATA[
+@single_run
+Scenario: Find as many pairs as possible within 90 seconds &amp#27;[90m# features/memory.feature:25&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe memory game is open&amp#27;[0m                            &amp#27;[90m# steps.MemorySteps.theMemoryGameIsOpen()&amp#27;[0m
+[TRACE] REVEAL (0,0) hiddenBefore=true result=🌟 in 761ms
+[TRACE] REVEAL (0,1) hiddenBefore=true result=🍎 in 975ms
+[TRACE] HIDE   (0,1) hiddenAfter=true in 988ms
+[TRACE] HIDE   (0,0) hiddenAfter=true in 17ms
+[TRACE] REVEAL (0,2) hiddenBefore=true result=⚽️ in 722ms
+[TRACE] REVEAL (0,3) hiddenBefore=true result=🚗 in 977ms
+[TRACE] HIDE   (0,3) hiddenAfter=true in 962ms
+[TRACE] HIDE   (0,2) hiddenAfter=true in 12ms
+[TRACE] REVEAL (1,3) hiddenBefore=true result=🚗 in 751ms
+[TRACE] REVEAL (0,3) hiddenBefore=true result=🚗 in 982ms
+[TRACE] CLEARED (1,3) & (0,3) symbol=🚗
+[TRACE] REVEAL (1,2) hiddenBefore=true result=🎉 in 712ms
+[TRACE] REVEAL (1,1) hiddenBefore=true result=😀 in 976ms
+[TRACE] HIDE   (1,1) hiddenAfter=true in 985ms
+[TRACE] HIDE   (1,2) hiddenAfter=true in 17ms
+[TRACE] REVEAL (1,0) hiddenBefore=true result=😀 in 1704ms
+[TRACE] REVEAL (1,1) hiddenBefore=true result=😀 in 1001ms
+[TRACE] CLEARED (1,0) & (1,1) symbol=😀
+[TRACE] REVEAL (2,0) hiddenBefore=true result=🐶 in 717ms
+[TRACE] REVEAL (2,1) hiddenBefore=true result=🐶 in 956ms
+[TRACE] CLEARED (2,0) & (2,1) symbol=🐶
+[TRACE] REVEAL (2,2) hiddenBefore=true result=🎉 in 732ms
+[TRACE] REVEAL (1,2) hiddenBefore=true result=🎉 in 980ms
+[TRACE] CLEARED (2,2) & (1,2) symbol=🎉
+[TRACE] REVEAL (2,3) hiddenBefore=true result=⚽️ in 847ms
+[TRACE] REVEAL (0,2) hiddenBefore=true result=⚽️ in 873ms
+[TRACE] CLEARED (2,3) & (0,2) symbol=⚽️
+[TRACE] REVEAL (3,3) hiddenBefore=true result=🍎 in 742ms
+[TRACE] REVEAL (0,1) hiddenBefore=true result=🍎 in 976ms
+[TRACE] CLEARED (3,3) & (0,1) symbol=🍎
+[TRACE] REVEAL (3,2) hiddenBefore=true result=✈️ in 762ms
+[TRACE] REVEAL (3,1) hiddenBefore=true result=✈️ in 976ms
+[TRACE] CLEARED (3,2) & (3,1) symbol=✈️
+[TRACE] REVEAL (3,0) hiddenBefore=true result=🌟 in 743ms
+[TRACE] REVEAL (0,0) hiddenBefore=true result=null in 707ms
+[TRACE] HIDE   (3,0) hiddenAfter=false in 2031ms
+  &amp#27;[31mWhen &amp#27;[0m&amp#27;[31mI solve pairs for at most &amp#27;[0m&amp#27;[31m&amp#27;[1m90&amp#27;[0m&amp#27;[31m seconds&amp#27;[0m                &amp#27;[90m# steps.MemorySteps.iSolvePairsForAtMostSeconds(int)&amp#27;[0m
+      &amp#27;[31morg.openqa.selenium.WebDriverException: The process has received SIGINT signal
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, findElement {value=de.simplytest.simplyturn:id/tile_1_3, using=id}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at pages.MemoryPage.tile(MemoryPage.java:37)
+	at pages.MemoryPage.tileText(MemoryPage.java:45)
+	at pages.MemoryPage.isTileHidden(MemoryPage.java:92)
+	at pages.MemoryPage.countHiddenTiles(MemoryPage.java:199)
+	at support.MemorySolver.solveAllPairs(MemorySolver.java:35)
+	at steps.MemorySteps.iSolvePairsForAtMostSeconds(MemorySteps.java:124)
+	at ✽.I solve pairs for at most 90 seconds(classpath:features/memory.feature:26)
+&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mthe turn counter increases&amp#27;[0m                          &amp#27;[90m# steps.MemorySteps.theTurnCounterIncreases()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@single_run&apos; did not match this scenario"/>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.0">
+    <skipped message="&apos;cucumber.filter.tags=@single_run&apos; did not match this scenario"/>
+  </testcase>
+  <testcase name="Cucumber" classname="RunCucumberTest" time="47.601">
+    <error message="A session is either terminated or not started&#10;Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.6.1&apos;, java.version: &apos;25&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, quit {}]&#10;Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}&#10;Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7" type="org.openqa.selenium.NoSuchSessionException"><![CDATA[org.openqa.selenium.NoSuchSessionException: 
+A session is either terminated or not started
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, quit {}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:230)
+	at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:458)
+	at support.DriverFactory.quitDriver(DriverFactory.java:73)
+	at support.Hooks.afterAll(Hooks.java:16)
+]]></error>
+    <system-out><![CDATA[      &amp#27;[31morg.openqa.selenium.NoSuchSessionException: A session is either terminated or not started
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '25'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a1eebd77-25a5-48bd-b7f4-8acc6e368cd7, quit {}]
+Capabilities {appium:app: /Users/xeniabechthold/Downl..., appium:appActivity: de.simplytest.simplyturn.Me..., appium:appPackage: de.simplytest.simplyturn, appium:automationName: UiAutomator2, appium:avd: Medium_Phone_API_36.1, appium:databaseEnabled: false, appium:desired: {app: /Users/xeniabechthold/Downl..., automationName: UiAutomator2, avd: Medium_Phone_API_36.1, deviceName: emulator-5554, isHeadless: false, newCommandTimeout: 120, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:isHeadless: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 120, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a1eebd77-25a5-48bd-b7f4-8acc6e368cd7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:230)
+	at org.openqa.selenium.remote.RemoteWebDriver.quit(RemoteWebDriver.java:458)
+	at support.DriverFactory.quitDriver(DriverFactory.java:73)
+	at support.Hooks.afterAll(Hooks.java:16)
+&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>
